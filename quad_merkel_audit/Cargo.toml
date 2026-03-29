@@ -1,0 +1,18 @@
+[package]
+name = "quad_merkel_audit"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+# The pairing-friendly curve crate
+bls12_381 = "0.8"
+# Traits for finite fields and elliptic curve groups
+ff = "0.13"
+group = "0.13"
+# Random number generation
+rand_core = { version = "0.6", features = ["getrandom"] }
+# Hashing
+sha2 = "0.10"
+hex = "0.4"
+rayon = "1.8"
+rand = "0.8"

@@ -1,0 +1,807 @@
+ROCKETS — DETAILED TEXT OVERVIEW
+
+Rockets are self-propelled vehicles that move by expelling high-speed exhaust gases. Their design combines physics, chemistry, materials science, and control engineering.
+
+HISTORY
+The first rockets were created in ancient China for fireworks and warfare. Centuries later, advances in chemistry and physics enabled liquid-fueled rockets like those built by Robert Goddard. During the 20th century, rockets became the core of space exploration efforts by the United States, USSR, and others.
+
+PHYSICS OF ROCKET PROPULSION
+Rockets obey Newton’s third law: every action has an equal and opposite reaction. Thrust (F) = mass flow rate × exhaust velocity. Efficiency is measured in specific impulse (Isp), which expresses how long one kilogram of propellant can produce one kilogram of thrust.
+
+TYPES OF ROCKET ENGINES
+- Solid rocket motors: contain pre-mixed fuel and oxidizer in a solid form.
+- Liquid rocket engines: store fuel and oxidizer separately, mixed in a combustion chamber.
+- Hybrid rockets: combine a solid fuel with a liquid oxidizer.
+- Electric propulsion: uses electricity to accelerate ions, very efficient for deep-space missions.
+
+COMPONENTS OF A ROCKET
+1. Propulsion system: includes engines and turbopumps.
+2. Structure: the load-bearing frame of the rocket.
+3. Guidance and navigation: gyroscopes, star trackers, and computers that keep it on course.
+4. Payload section: carries satellites, probes, or crew.
+5. Thermal systems: manage heating during ascent and reentry.
+
+THE ROCKET EQUATION
+Δv = Isp × g0 × ln(m0 / mf)
+where Δv is change in velocity, g0 is standard gravity, m0 initial mass, and mf final mass.
+This fundamental relationship defines performance limits of any rocket.
+
+STAGING
+Rockets use multiple stages to discard empty tanks and increase efficiency. Each stage burns its fuel and then separates, allowing the next stage to ignite.
+
+REUSABILITY
+Modern rockets, such as SpaceX’s Falcon 9, are partially reusable. Recovered boosters can be flown again after inspection and refurbishment, greatly reducing cost.
+
+MATERIALS AND MANUFACTURING
+Rockets are built from lightweight and heat-resistant materials such as aluminum alloys, titanium, and carbon fiber. Additive manufacturing (3D printing) is revolutionizing production of complex components.
+
+LAUNCH AND OPERATIONS
+A launch involves countdown, fueling, engine ignition, liftoff, stage separation, and payload deployment. Each phase is monitored by ground systems for telemetry and safety.
+
+FUTURE TECHNOLOGIES
+Next-generation propulsion includes nuclear thermal rockets, methane engines, and reusable upper stages. Interplanetary travel will rely on high-efficiency systems and on-orbit refueling.
+
+ROCKETS — DETAILED TEXT OVERVIEW
+
+Rockets are self-propelled vehicles that move by expelling high-speed exhaust gases. Their design combines physics, chemistry, materials science, and control engineering.
+
+HISTORY
+The first rockets were created in ancient China for fireworks and warfare. Centuries later, advances in chemistry and physics enabled liquid-fueled rockets like those built by Robert Goddard. During the 20th century, rockets became the core of space exploration efforts by the United States, USSR, and others.
+
+PHYSICS OF ROCKET PROPULSION
+Rockets obey Newton’s third law: every action has an equal and opposite reaction. Thrust (F) = mass flow rate × exhaust velocity. Efficiency is measured in specific impulse (Isp), which expresses how long one kilogram of propellant can produce one kilogram of thrust.
+
+TYPES OF ROCKET ENGINES
+- Solid rocket motors: contain pre-mixed fuel and oxidizer in a solid form.
+- Liquid rocket engines: store fuel and oxidizer separately, mixed in a combustion chamber.
+- Hybrid rockets: combine a solid fuel with a liquid oxidizer.
+- Electric propulsion: uses electricity to accelerate ions, very efficient for deep-space missions.
+
+COMPONENTS OF A ROCKET
+1. Propulsion system: includes engines and turbopumps.
+2. Structure: the load-bearing frame of the rocket.
+3. Guidance and navigation: gyroscopes, star trackers, and computers that keep it on course.
+4. Payload section: carries satellites, probes, or crew.
+5. Thermal systems: manage heating during ascent and reentry.
+
+THE ROCKET EQUATION
+Δv = Isp × g0 × ln(m0 / mf)
+where Δv is change in velocity, g0 is standard gravity, m0 initial mass, and mf final mass.
+This fundamental relationship defines performance limits of any rocket.
+
+STAGING
+Rockets use multiple stages to discard empty tanks and increase efficiency. Each stage burns its fuel and then separates, allowing the next stage to ignite.
+
+REUSABILITY
+Modern rockets, such as SpaceX’s Falcon 9, are partially reusable. Recovered boosters can be flown again after inspection and refurbishment, greatly reducing cost.
+
+MATERIALS AND MANUFACTURING
+Rockets are built from lightweight and heat-resistant materials such as aluminum alloys, titanium, and carbon fiber. Additive manufacturing (3D printing) is revolutionizing production of complex components.
+
+LAUNCH AND OPERATIONS
+A launch involves countdown, fueling, engine ignition, liftoff, stage separation, and payload deployment. Each phase is monitored by ground systems for telemetry and safety.
+
+FUTURE TECHNOLOGIES
+Next-generation propulsion includes nuclear thermal rockets, methane engines, and reusable upper stages. Interplanetary travel will rely on high-efficiency systems and on-orbit refueling.
+
+ROCKETS — DETAILED TEXT OVERVIEW
+
+Rockets are self-propelled vehicles that move by expelling high-speed exhaust gases. Their design combines physics, chemistry, materials science, and control engineering.
+
+HISTORY
+The first rockets were created in ancient China for fireworks and warfare. Centuries later, advances in chemistry and physics enabled liquid-fueled rockets like those built by Robert Goddard. During the 20th century, rockets became the core of space exploration efforts by the United States, USSR, and others.
+
+PHYSICS OF ROCKET PROPULSION
+Rockets obey Newton’s third law: every action has an equal and opposite reaction. Thrust (F) = mass flow rate × exhaust velocity. Efficiency is measured in specific impulse (Isp), which expresses how long one kilogram of propellant can produce one kilogram of thrust.
+
+TYPES OF ROCKET ENGINES
+- Solid rocket motors: contain pre-mixed fuel and oxidizer in a solid form.
+- Liquid rocket engines: store fuel and oxidizer separately, mixed in a combustion chamber.
+- Hybrid rockets: combine a solid fuel with a liquid oxidizer.
+- Electric propulsion: uses electricity to accelerate ions, very efficient for deep-space missions.
+
+COMPONENTS OF A ROCKET
+1. Propulsion system: includes engines and turbopumps.
+2. Structure: the load-bearing frame of the rocket.
+3. Guidance and navigation: gyroscopes, star trackers, and computers that keep it on course.
+4. Payload section: carries satellites, probes, or crew.
+5. Thermal systems: manage heating during ascent and reentry.
+
+THE ROCKET EQUATION
+Δv = Isp × g0 × ln(m0 / mf)
+where Δv is change in velocity, g0 is standard gravity, m0 initial mass, and mf final mass.
+This fundamental relationship defines performance limits of any rocket.
+
+STAGING
+Rockets use multiple stages to discard empty tanks and increase efficiency. Each stage burns its fuel and then separates, allowing the next stage to ignite.
+
+REUSABILITY
+Modern rockets, such as SpaceX’s Falcon 9, are partially reusable. Recovered boosters can be flown again after inspection and refurbishment, greatly reducing cost.
+
+MATERIALS AND MANUFACTURING
+Rockets are built from lightweight and heat-resistant materials such as aluminum alloys, titanium, and carbon fiber. Additive manufacturing (3D printing) is revolutionizing production of complex components.
+
+LAUNCH AND OPERATIONS
+A launch involves countdown, fueling, engine ignition, liftoff, stage separation, and payload deployment. Each phase is monitored by ground systems for telemetry and safety.
+
+FUTURE TECHNOLOGIES
+Next-generation propulsion includes nuclear thermal rockets, methane engines, and reusable upper stages. Interplanetary travel will rely on high-efficiency systems and on-orbit refueling.
+
+ROCKETS — DETAILED TEXT OVERVIEW
+
+Rockets are self-propelled vehicles that move by expelling high-speed exhaust gases. Their design combines physics, chemistry, materials science, and control engineering.
+
+HISTORY
+The first rockets were created in ancient China for fireworks and warfare. Centuries later, advances in chemistry and physics enabled liquid-fueled rockets like those built by Robert Goddard. During the 20th century, rockets became the core of space exploration efforts by the United States, USSR, and others.
+
+PHYSICS OF ROCKET PROPULSION
+Rockets obey Newton’s third law: every action has an equal and opposite reaction. Thrust (F) = mass flow rate × exhaust velocity. Efficiency is measured in specific impulse (Isp), which expresses how long one kilogram of propellant can produce one kilogram of thrust.
+
+TYPES OF ROCKET ENGINES
+- Solid rocket motors: contain pre-mixed fuel and oxidizer in a solid form.
+- Liquid rocket engines: store fuel and oxidizer separately, mixed in a combustion chamber.
+- Hybrid rockets: combine a solid fuel with a liquid oxidizer.
+- Electric propulsion: uses electricity to accelerate ions, very efficient for deep-space missions.
+
+COMPONENTS OF A ROCKET
+1. Propulsion system: includes engines and turbopumps.
+2. Structure: the load-bearing frame of the rocket.
+3. Guidance and navigation: gyroscopes, star trackers, and computers that keep it on course.
+4. Payload section: carries satellites, probes, or crew.
+5. Thermal systems: manage heating during ascent and reentry.
+
+THE ROCKET EQUATION
+Δv = Isp × g0 × ln(m0 / mf)
+where Δv is change in velocity, g0 is standard gravity, m0 initial mass, and mf final mass.
+This fundamental relationship defines performance limits of any rocket.
+
+STAGING
+Rockets use multiple stages to discard empty tanks and increase efficiency. Each stage burns its fuel and then separates, allowing the next stage to ignite.
+
+REUSABILITY
+Modern rockets, such as SpaceX’s Falcon 9, are partially reusable. Recovered boosters can be flown again after inspection and refurbishment, greatly reducing cost.
+
+MATERIALS AND MANUFACTURING
+Rockets are built from lightweight and heat-resistant materials such as aluminum alloys, titanium, and carbon fiber. Additive manufacturing (3D printing) is revolutionizing production of complex components.
+
+LAUNCH AND OPERATIONS
+A launch involves countdown, fueling, engine ignition, liftoff, stage separation, and payload deployment. Each phase is monitored by ground systems for telemetry and safety.
+
+FUTURE TECHNOLOGIES
+Next-generation propulsion includes nuclear thermal rockets, methane engines, and reusable upper stages. Interplanetary travel will rely on high-efficiency systems and on-orbit refueling.
+
+ROCKETS — DETAILED TEXT OVERVIEW
+
+Rockets are self-propelled vehicles that move by expelling high-speed exhaust gases. Their design combines physics, chemistry, materials science, and control engineering.
+
+HISTORY
+The first rockets were created in ancient China for fireworks and warfare. Centuries later, advances in chemistry and physics enabled liquid-fueled rockets like those built by Robert Goddard. During the 20th century, rockets became the core of space exploration efforts by the United States, USSR, and others.
+
+PHYSICS OF ROCKET PROPULSION
+Rockets obey Newton’s third law: every action has an equal and opposite reaction. Thrust (F) = mass flow rate × exhaust velocity. Efficiency is measured in specific impulse (Isp), which expresses how long one kilogram of propellant can produce one kilogram of thrust.
+
+TYPES OF ROCKET ENGINES
+- Solid rocket motors: contain pre-mixed fuel and oxidizer in a solid form.
+- Liquid rocket engines: store fuel and oxidizer separately, mixed in a combustion chamber.
+- Hybrid rockets: combine a solid fuel with a liquid oxidizer.
+- Electric propulsion: uses electricity to accelerate ions, very efficient for deep-space missions.
+
+COMPONENTS OF A ROCKET
+1. Propulsion system: includes engines and turbopumps.
+2. Structure: the load-bearing frame of the rocket.
+3. Guidance and navigation: gyroscopes, star trackers, and computers that keep it on course.
+4. Payload section: carries satellites, probes, or crew.
+5. Thermal systems: manage heating during ascent and reentry.
+
+THE ROCKET EQUATION
+Δv = Isp × g0 × ln(m0 / mf)
+where Δv is change in velocity, g0 is standard gravity, m0 initial mass, and mf final mass.
+This fundamental relationship defines performance limits of any rocket.
+
+STAGING
+Rockets use multiple stages to discard empty tanks and increase efficiency. Each stage burns its fuel and then separates, allowing the next stage to ignite.
+
+REUSABILITY
+Modern rockets, such as SpaceX’s Falcon 9, are partially reusable. Recovered boosters can be flown again after inspection and refurbishment, greatly reducing cost.
+
+MATERIALS AND MANUFACTURING
+Rockets are built from lightweight and heat-resistant materials such as aluminum alloys, titanium, and carbon fiber. Additive manufacturing (3D printing) is revolutionizing production of complex components.
+
+LAUNCH AND OPERATIONS
+A launch involves countdown, fueling, engine ignition, liftoff, stage separation, and payload deployment. Each phase is monitored by ground systems for telemetry and safety.
+
+FUTURE TECHNOLOGIES
+Next-generation propulsion includes nuclear thermal rockets, methane engines, and reusable upper stages. Interplanetary travel will rely on high-efficiency systems and on-orbit refueling.
+
+ROCKETS — DETAILED TEXT OVERVIEW
+
+Rockets are self-propelled vehicles that move by expelling high-speed exhaust gases. Their design combines physics, chemistry, materials science, and control engineering.
+
+HISTORY
+The first rockets were created in ancient China for fireworks and warfare. Centuries later, advances in chemistry and physics enabled liquid-fueled rockets like those built by Robert Goddard. During the 20th century, rockets became the core of space exploration efforts by the United States, USSR, and others.
+
+PHYSICS OF ROCKET PROPULSION
+Rockets obey Newton’s third law: every action has an equal and opposite reaction. Thrust (F) = mass flow rate × exhaust velocity. Efficiency is measured in specific impulse (Isp), which expresses how long one kilogram of propellant can produce one kilogram of thrust.
+
+TYPES OF ROCKET ENGINES
+- Solid rocket motors: contain pre-mixed fuel and oxidizer in a solid form.
+- Liquid rocket engines: store fuel and oxidizer separately, mixed in a combustion chamber.
+- Hybrid rockets: combine a solid fuel with a liquid oxidizer.
+- Electric propulsion: uses electricity to accelerate ions, very efficient for deep-space missions.
+
+COMPONENTS OF A ROCKET
+1. Propulsion system: includes engines and turbopumps.
+2. Structure: the load-bearing frame of the rocket.
+3. Guidance and navigation: gyroscopes, star trackers, and computers that keep it on course.
+4. Payload section: carries satellites, probes, or crew.
+5. Thermal systems: manage heating during ascent and reentry.
+
+THE ROCKET EQUATION
+Δv = Isp × g0 × ln(m0 / mf)
+where Δv is change in velocity, g0 is standard gravity, m0 initial mass, and mf final mass.
+This fundamental relationship defines performance limits of any rocket.
+
+STAGING
+Rockets use multiple stages to discard empty tanks and increase efficiency. Each stage burns its fuel and then separates, allowing the next stage to ignite.
+
+REUSABILITY
+Modern rockets, such as SpaceX’s Falcon 9, are partially reusable. Recovered boosters can be flown again after inspection and refurbishment, greatly reducing cost.
+
+MATERIALS AND MANUFACTURING
+Rockets are built from lightweight and heat-resistant materials such as aluminum alloys, titanium, and carbon fiber. Additive manufacturing (3D printing) is revolutionizing production of complex components.
+
+LAUNCH AND OPERATIONS
+A launch involves countdown, fueling, engine ignition, liftoff, stage separation, and payload deployment. Each phase is monitored by ground systems for telemetry and safety.
+
+FUTURE TECHNOLOGIES
+Next-generation propulsion includes nuclear thermal rockets, methane engines, and reusable upper stages. Interplanetary travel will rely on high-efficiency systems and on-orbit refueling.
+
+ROCKETS — DETAILED TEXT OVERVIEW
+
+Rockets are self-propelled vehicles that move by expelling high-speed exhaust gases. Their design combines physics, chemistry, materials science, and control engineering.
+
+HISTORY
+The first rockets were created in ancient China for fireworks and warfare. Centuries later, advances in chemistry and physics enabled liquid-fueled rockets like those built by Robert Goddard. During the 20th century, rockets became the core of space exploration efforts by the United States, USSR, and others.
+
+PHYSICS OF ROCKET PROPULSION
+Rockets obey Newton’s third law: every action has an equal and opposite reaction. Thrust (F) = mass flow rate × exhaust velocity. Efficiency is measured in specific impulse (Isp), which expresses how long one kilogram of propellant can produce one kilogram of thrust.
+
+TYPES OF ROCKET ENGINES
+- Solid rocket motors: contain pre-mixed fuel and oxidizer in a solid form.
+- Liquid rocket engines: store fuel and oxidizer separately, mixed in a combustion chamber.
+- Hybrid rockets: combine a solid fuel with a liquid oxidizer.
+- Electric propulsion: uses electricity to accelerate ions, very efficient for deep-space missions.
+
+COMPONENTS OF A ROCKET
+1. Propulsion system: includes engines and turbopumps.
+2. Structure: the load-bearing frame of the rocket.
+3. Guidance and navigation: gyroscopes, star trackers, and computers that keep it on course.
+4. Payload section: carries satellites, probes, or crew.
+5. Thermal systems: manage heating during ascent and reentry.
+
+THE ROCKET EQUATION
+Δv = Isp × g0 × ln(m0 / mf)
+where Δv is change in velocity, g0 is standard gravity, m0 initial mass, and mf final mass.
+This fundamental relationship defines performance limits of any rocket.
+
+STAGING
+Rockets use multiple stages to discard empty tanks and increase efficiency. Each stage burns its fuel and then separates, allowing the next stage to ignite.
+
+REUSABILITY
+Modern rockets, such as SpaceX’s Falcon 9, are partially reusable. Recovered boosters can be flown again after inspection and refurbishment, greatly reducing cost.
+
+MATERIALS AND MANUFACTURING
+Rockets are built from lightweight and heat-resistant materials such as aluminum alloys, titanium, and carbon fiber. Additive manufacturing (3D printing) is revolutionizing production of complex components.
+
+LAUNCH AND OPERATIONS
+A launch involves countdown, fueling, engine ignition, liftoff, stage separation, and payload deployment. Each phase is monitored by ground systems for telemetry and safety.
+
+FUTURE TECHNOLOGIES
+Next-generation propulsion includes nuclear thermal rockets, methane engines, and reusable upper stages. Interplanetary travel will rely on high-efficiency systems and on-orbit refueling.
+
+ROCKETS — DETAILED TEXT OVERVIEW
+
+Rockets are self-propelled vehicles that move by expelling high-speed exhaust gases. Their design combines physics, chemistry, materials science, and control engineering.
+
+HISTORY
+The first rockets were created in ancient China for fireworks and warfare. Centuries later, advances in chemistry and physics enabled liquid-fueled rockets like those built by Robert Goddard. During the 20th century, rockets became the core of space exploration efforts by the United States, USSR, and others.
+
+PHYSICS OF ROCKET PROPULSION
+Rockets obey Newton’s third law: every action has an equal and opposite reaction. Thrust (F) = mass flow rate × exhaust velocity. Efficiency is measured in specific impulse (Isp), which expresses how long one kilogram of propellant can produce one kilogram of thrust.
+
+TYPES OF ROCKET ENGINES
+- Solid rocket motors: contain pre-mixed fuel and oxidizer in a solid form.
+- Liquid rocket engines: store fuel and oxidizer separately, mixed in a combustion chamber.
+- Hybrid rockets: combine a solid fuel with a liquid oxidizer.
+- Electric propulsion: uses electricity to accelerate ions, very efficient for deep-space missions.
+
+COMPONENTS OF A ROCKET
+1. Propulsion system: includes engines and turbopumps.
+2. Structure: the load-bearing frame of the rocket.
+3. Guidance and navigation: gyroscopes, star trackers, and computers that keep it on course.
+4. Payload section: carries satellites, probes, or crew.
+5. Thermal systems: manage heating during ascent and reentry.
+
+THE ROCKET EQUATION
+Δv = Isp × g0 × ln(m0 / mf)
+where Δv is change in velocity, g0 is standard gravity, m0 initial mass, and mf final mass.
+This fundamental relationship defines performance limits of any rocket.
+
+STAGING
+Rockets use multiple stages to discard empty tanks and increase efficiency. Each stage burns its fuel and then separates, allowing the next stage to ignite.
+
+REUSABILITY
+Modern rockets, such as SpaceX’s Falcon 9, are partially reusable. Recovered boosters can be flown again after inspection and refurbishment, greatly reducing cost.
+
+MATERIALS AND MANUFACTURING
+Rockets are built from lightweight and heat-resistant materials such as aluminum alloys, titanium, and carbon fiber. Additive manufacturing (3D printing) is revolutionizing production of complex components.
+
+LAUNCH AND OPERATIONS
+A launch involves countdown, fueling, engine ignition, liftoff, stage separation, and payload deployment. Each phase is monitored by ground systems for telemetry and safety.
+
+FUTURE TECHNOLOGIES
+Next-generation propulsion includes nuclear thermal rockets, methane engines, and reusable upper stages. Interplanetary travel will rely on high-efficiency systems and on-orbit refueling.
+
+ROCKETS — DETAILED TEXT OVERVIEW
+
+Rockets are self-propelled vehicles that move by expelling high-speed exhaust gases. Their design combines physics, chemistry, materials science, and control engineering.
+
+HISTORY
+The first rockets were created in ancient China for fireworks and warfare. Centuries later, advances in chemistry and physics enabled liquid-fueled rockets like those built by Robert Goddard. During the 20th century, rockets became the core of space exploration efforts by the United States, USSR, and others.
+
+PHYSICS OF ROCKET PROPULSION
+Rockets obey Newton’s third law: every action has an equal and opposite reaction. Thrust (F) = mass flow rate × exhaust velocity. Efficiency is measured in specific impulse (Isp), which expresses how long one kilogram of propellant can produce one kilogram of thrust.
+
+TYPES OF ROCKET ENGINES
+- Solid rocket motors: contain pre-mixed fuel and oxidizer in a solid form.
+- Liquid rocket engines: store fuel and oxidizer separately, mixed in a combustion chamber.
+- Hybrid rockets: combine a solid fuel with a liquid oxidizer.
+- Electric propulsion: uses electricity to accelerate ions, very efficient for deep-space missions.
+
+COMPONENTS OF A ROCKET
+1. Propulsion system: includes engines and turbopumps.
+2. Structure: the load-bearing frame of the rocket.
+3. Guidance and navigation: gyroscopes, star trackers, and computers that keep it on course.
+4. Payload section: carries satellites, probes, or crew.
+5. Thermal systems: manage heating during ascent and reentry.
+
+THE ROCKET EQUATION
+Δv = Isp × g0 × ln(m0 / mf)
+where Δv is change in velocity, g0 is standard gravity, m0 initial mass, and mf final mass.
+This fundamental relationship defines performance limits of any rocket.
+
+STAGING
+Rockets use multiple stages to discard empty tanks and increase efficiency. Each stage burns its fuel and then separates, allowing the next stage to ignite.
+
+REUSABILITY
+Modern rockets, such as SpaceX’s Falcon 9, are partially reusable. Recovered boosters can be flown again after inspection and refurbishment, greatly reducing cost.
+
+MATERIALS AND MANUFACTURING
+Rockets are built from lightweight and heat-resistant materials such as aluminum alloys, titanium, and carbon fiber. Additive manufacturing (3D printing) is revolutionizing production of complex components.
+
+LAUNCH AND OPERATIONS
+A launch involves countdown, fueling, engine ignition, liftoff, stage separation, and payload deployment. Each phase is monitored by ground systems for telemetry and safety.
+
+FUTURE TECHNOLOGIES
+Next-generation propulsion includes nuclear thermal rockets, methane engines, and reusable upper stages. Interplanetary travel will rely on high-efficiency systems and on-orbit refueling.
+
+ROCKETS — DETAILED TEXT OVERVIEW
+
+Rockets are self-propelled vehicles that move by expelling high-speed exhaust gases. Their design combines physics, chemistry, materials science, and control engineering.
+
+HISTORY
+The first rockets were created in ancient China for fireworks and warfare. Centuries later, advances in chemistry and physics enabled liquid-fueled rockets like those built by Robert Goddard. During the 20th century, rockets became the core of space exploration efforts by the United States, USSR, and others.
+
+PHYSICS OF ROCKET PROPULSION
+Rockets obey Newton’s third law: every action has an equal and opposite reaction. Thrust (F) = mass flow rate × exhaust velocity. Efficiency is measured in specific impulse (Isp), which expresses how long one kilogram of propellant can produce one kilogram of thrust.
+
+TYPES OF ROCKET ENGINES
+- Solid rocket motors: contain pre-mixed fuel and oxidizer in a solid form.
+- Liquid rocket engines: store fuel and oxidizer separately, mixed in a combustion chamber.
+- Hybrid rockets: combine a solid fuel with a liquid oxidizer.
+- Electric propulsion: uses electricity to accelerate ions, very efficient for deep-space missions.
+
+COMPONENTS OF A ROCKET
+1. Propulsion system: includes engines and turbopumps.
+2. Structure: the load-bearing frame of the rocket.
+3. Guidance and navigation: gyroscopes, star trackers, and computers that keep it on course.
+4. Payload section: carries satellites, probes, or crew.
+5. Thermal systems: manage heating during ascent and reentry.
+
+THE ROCKET EQUATION
+Δv = Isp × g0 × ln(m0 / mf)
+where Δv is change in velocity, g0 is standard gravity, m0 initial mass, and mf final mass.
+This fundamental relationship defines performance limits of any rocket.
+
+STAGING
+Rockets use multiple stages to discard empty tanks and increase efficiency. Each stage burns its fuel and then separates, allowing the next stage to ignite.
+
+REUSABILITY
+Modern rockets, such as SpaceX’s Falcon 9, are partially reusable. Recovered boosters can be flown again after inspection and refurbishment, greatly reducing cost.
+
+MATERIALS AND MANUFACTURING
+Rockets are built from lightweight and heat-resistant materials such as aluminum alloys, titanium, and carbon fiber. Additive manufacturing (3D printing) is revolutionizing production of complex components.
+
+LAUNCH AND OPERATIONS
+A launch involves countdown, fueling, engine ignition, liftoff, stage separation, and payload deployment. Each phase is monitored by ground systems for telemetry and safety.
+
+FUTURE TECHNOLOGIES
+Next-generation propulsion includes nuclear thermal rockets, methane engines, and reusable upper stages. Interplanetary travel will rely on high-efficiency systems and on-orbit refueling.
+
+ROCKETS — DETAILED TEXT OVERVIEW
+
+Rockets are self-propelled vehicles that move by expelling high-speed exhaust gases. Their design combines physics, chemistry, materials science, and control engineering.
+
+HISTORY
+The first rockets were created in ancient China for fireworks and warfare. Centuries later, advances in chemistry and physics enabled liquid-fueled rockets like those built by Robert Goddard. During the 20th century, rockets became the core of space exploration efforts by the United States, USSR, and others.
+
+PHYSICS OF ROCKET PROPULSION
+Rockets obey Newton’s third law: every action has an equal and opposite reaction. Thrust (F) = mass flow rate × exhaust velocity. Efficiency is measured in specific impulse (Isp), which expresses how long one kilogram of propellant can produce one kilogram of thrust.
+
+TYPES OF ROCKET ENGINES
+- Solid rocket motors: contain pre-mixed fuel and oxidizer in a solid form.
+- Liquid rocket engines: store fuel and oxidizer separately, mixed in a combustion chamber.
+- Hybrid rockets: combine a solid fuel with a liquid oxidizer.
+- Electric propulsion: uses electricity to accelerate ions, very efficient for deep-space missions.
+
+COMPONENTS OF A ROCKET
+1. Propulsion system: includes engines and turbopumps.
+2. Structure: the load-bearing frame of the rocket.
+3. Guidance and navigation: gyroscopes, star trackers, and computers that keep it on course.
+4. Payload section: carries satellites, probes, or crew.
+5. Thermal systems: manage heating during ascent and reentry.
+
+THE ROCKET EQUATION
+Δv = Isp × g0 × ln(m0 / mf)
+where Δv is change in velocity, g0 is standard gravity, m0 initial mass, and mf final mass.
+This fundamental relationship defines performance limits of any rocket.
+
+STAGING
+Rockets use multiple stages to discard empty tanks and increase efficiency. Each stage burns its fuel and then separates, allowing the next stage to ignite.
+
+REUSABILITY
+Modern rockets, such as SpaceX’s Falcon 9, are partially reusable. Recovered boosters can be flown again after inspection and refurbishment, greatly reducing cost.
+
+MATERIALS AND MANUFACTURING
+Rockets are built from lightweight and heat-resistant materials such as aluminum alloys, titanium, and carbon fiber. Additive manufacturing (3D printing) is revolutionizing production of complex components.
+
+LAUNCH AND OPERATIONS
+A launch involves countdown, fueling, engine ignition, liftoff, stage separation, and payload deployment. Each phase is monitored by ground systems for telemetry and safety.
+
+FUTURE TECHNOLOGIES
+Next-generation propulsion includes nuclear thermal rockets, methane engines, and reusable upper stages. Interplanetary travel will rely on high-efficiency systems and on-orbit refueling.
+
+ROCKETS — DETAILED TEXT OVERVIEW
+
+Rockets are self-propelled vehicles that move by expelling high-speed exhaust gases. Their design combines physics, chemistry, materials science, and control engineering.
+
+HISTORY
+The first rockets were created in ancient China for fireworks and warfare. Centuries later, advances in chemistry and physics enabled liquid-fueled rockets like those built by Robert Goddard. During the 20th century, rockets became the core of space exploration efforts by the United States, USSR, and others.
+
+PHYSICS OF ROCKET PROPULSION
+Rockets obey Newton’s third law: every action has an equal and opposite reaction. Thrust (F) = mass flow rate × exhaust velocity. Efficiency is measured in specific impulse (Isp), which expresses how long one kilogram of propellant can produce one kilogram of thrust.
+
+TYPES OF ROCKET ENGINES
+- Solid rocket motors: contain pre-mixed fuel and oxidizer in a solid form.
+- Liquid rocket engines: store fuel and oxidizer separately, mixed in a combustion chamber.
+- Hybrid rockets: combine a solid fuel with a liquid oxidizer.
+- Electric propulsion: uses electricity to accelerate ions, very efficient for deep-space missions.
+
+COMPONENTS OF A ROCKET
+1. Propulsion system: includes engines and turbopumps.
+2. Structure: the load-bearing frame of the rocket.
+3. Guidance and navigation: gyroscopes, star trackers, and computers that keep it on course.
+4. Payload section: carries satellites, probes, or crew.
+5. Thermal systems: manage heating during ascent and reentry.
+
+THE ROCKET EQUATION
+Δv = Isp × g0 × ln(m0 / mf)
+where Δv is change in velocity, g0 is standard gravity, m0 initial mass, and mf final mass.
+This fundamental relationship defines performance limits of any rocket.
+
+STAGING
+Rockets use multiple stages to discard empty tanks and increase efficiency. Each stage burns its fuel and then separates, allowing the next stage to ignite.
+
+REUSABILITY
+Modern rockets, such as SpaceX’s Falcon 9, are partially reusable. Recovered boosters can be flown again after inspection and refurbishment, greatly reducing cost.
+
+MATERIALS AND MANUFACTURING
+Rockets are built from lightweight and heat-resistant materials such as aluminum alloys, titanium, and carbon fiber. Additive manufacturing (3D printing) is revolutionizing production of complex components.
+
+LAUNCH AND OPERATIONS
+A launch involves countdown, fueling, engine ignition, liftoff, stage separation, and payload deployment. Each phase is monitored by ground systems for telemetry and safety.
+
+FUTURE TECHNOLOGIES
+Next-generation propulsion includes nuclear thermal rockets, methane engines, and reusable upper stages. Interplanetary travel will rely on high-efficiency systems and on-orbit refueling.
+
+ROCKETS — DETAILED TEXT OVERVIEW
+
+Rockets are self-propelled vehicles that move by expelling high-speed exhaust gases. Their design combines physics, chemistry, materials science, and control engineering.
+
+HISTORY
+The first rockets were created in ancient China for fireworks and warfare. Centuries later, advances in chemistry and physics enabled liquid-fueled rockets like those built by Robert Goddard. During the 20th century, rockets became the core of space exploration efforts by the United States, USSR, and others.
+
+PHYSICS OF ROCKET PROPULSION
+Rockets obey Newton’s third law: every action has an equal and opposite reaction. Thrust (F) = mass flow rate × exhaust velocity. Efficiency is measured in specific impulse (Isp), which expresses how long one kilogram of propellant can produce one kilogram of thrust.
+
+TYPES OF ROCKET ENGINES
+- Solid rocket motors: contain pre-mixed fuel and oxidizer in a solid form.
+- Liquid rocket engines: store fuel and oxidizer separately, mixed in a combustion chamber.
+- Hybrid rockets: combine a solid fuel with a liquid oxidizer.
+- Electric propulsion: uses electricity to accelerate ions, very efficient for deep-space missions.
+
+COMPONENTS OF A ROCKET
+1. Propulsion system: includes engines and turbopumps.
+2. Structure: the load-bearing frame of the rocket.
+3. Guidance and navigation: gyroscopes, star trackers, and computers that keep it on course.
+4. Payload section: carries satellites, probes, or crew.
+5. Thermal systems: manage heating during ascent and reentry.
+
+THE ROCKET EQUATION
+Δv = Isp × g0 × ln(m0 / mf)
+where Δv is change in velocity, g0 is standard gravity, m0 initial mass, and mf final mass.
+This fundamental relationship defines performance limits of any rocket.
+
+STAGING
+Rockets use multiple stages to discard empty tanks and increase efficiency. Each stage burns its fuel and then separates, allowing the next stage to ignite.
+
+REUSABILITY
+Modern rockets, such as SpaceX’s Falcon 9, are partially reusable. Recovered boosters can be flown again after inspection and refurbishment, greatly reducing cost.
+
+MATERIALS AND MANUFACTURING
+Rockets are built from lightweight and heat-resistant materials such as aluminum alloys, titanium, and carbon fiber. Additive manufacturing (3D printing) is revolutionizing production of complex components.
+
+LAUNCH AND OPERATIONS
+A launch involves countdown, fueling, engine ignition, liftoff, stage separation, and payload deployment. Each phase is monitored by ground systems for telemetry and safety.
+
+FUTURE TECHNOLOGIES
+Next-generation propulsion includes nuclear thermal rockets, methane engines, and reusable upper stages. Interplanetary travel will rely on high-efficiency systems and on-orbit refueling.
+
+ROCKETS — DETAILED TEXT OVERVIEW
+
+Rockets are self-propelled vehicles that move by expelling high-speed exhaust gases. Their design combines physics, chemistry, materials science, and control engineering.
+
+HISTORY
+The first rockets were created in ancient China for fireworks and warfare. Centuries later, advances in chemistry and physics enabled liquid-fueled rockets like those built by Robert Goddard. During the 20th century, rockets became the core of space exploration efforts by the United States, USSR, and others.
+
+PHYSICS OF ROCKET PROPULSION
+Rockets obey Newton’s third law: every action has an equal and opposite reaction. Thrust (F) = mass flow rate × exhaust velocity. Efficiency is measured in specific impulse (Isp), which expresses how long one kilogram of propellant can produce one kilogram of thrust.
+
+TYPES OF ROCKET ENGINES
+- Solid rocket motors: contain pre-mixed fuel and oxidizer in a solid form.
+- Liquid rocket engines: store fuel and oxidizer separately, mixed in a combustion chamber.
+- Hybrid rockets: combine a solid fuel with a liquid oxidizer.
+- Electric propulsion: uses electricity to accelerate ions, very efficient for deep-space missions.
+
+COMPONENTS OF A ROCKET
+1. Propulsion system: includes engines and turbopumps.
+2. Structure: the load-bearing frame of the rocket.
+3. Guidance and navigation: gyroscopes, star trackers, and computers that keep it on course.
+4. Payload section: carries satellites, probes, or crew.
+5. Thermal systems: manage heating during ascent and reentry.
+
+THE ROCKET EQUATION
+Δv = Isp × g0 × ln(m0 / mf)
+where Δv is change in velocity, g0 is standard gravity, m0 initial mass, and mf final mass.
+This fundamental relationship defines performance limits of any rocket.
+
+STAGING
+Rockets use multiple stages to discard empty tanks and increase efficiency. Each stage burns its fuel and then separates, allowing the next stage to ignite.
+
+REUSABILITY
+Modern rockets, such as SpaceX’s Falcon 9, are partially reusable. Recovered boosters can be flown again after inspection and refurbishment, greatly reducing cost.
+
+MATERIALS AND MANUFACTURING
+Rockets are built from lightweight and heat-resistant materials such as aluminum alloys, titanium, and carbon fiber. Additive manufacturing (3D printing) is revolutionizing production of complex components.
+
+LAUNCH AND OPERATIONS
+A launch involves countdown, fueling, engine ignition, liftoff, stage separation, and payload deployment. Each phase is monitored by ground systems for telemetry and safety.
+
+FUTURE TECHNOLOGIES
+Next-generation propulsion includes nuclear thermal rockets, methane engines, and reusable upper stages. Interplanetary travel will rely on high-efficiency systems and on-orbit refueling.
+
+ROCKETS — DETAILED TEXT OVERVIEW
+
+Rockets are self-propelled vehicles that move by expelling high-speed exhaust gases. Their design combines physics, chemistry, materials science, and control engineering.
+
+HISTORY
+The first rockets were created in ancient China for fireworks and warfare. Centuries later, advances in chemistry and physics enabled liquid-fueled rockets like those built by Robert Goddard. During the 20th century, rockets became the core of space exploration efforts by the United States, USSR, and others.
+
+PHYSICS OF ROCKET PROPULSION
+Rockets obey Newton’s third law: every action has an equal and opposite reaction. Thrust (F) = mass flow rate × exhaust velocity. Efficiency is measured in specific impulse (Isp), which expresses how long one kilogram of propellant can produce one kilogram of thrust.
+
+TYPES OF ROCKET ENGINES
+- Solid rocket motors: contain pre-mixed fuel and oxidizer in a solid form.
+- Liquid rocket engines: store fuel and oxidizer separately, mixed in a combustion chamber.
+- Hybrid rockets: combine a solid fuel with a liquid oxidizer.
+- Electric propulsion: uses electricity to accelerate ions, very efficient for deep-space missions.
+
+COMPONENTS OF A ROCKET
+1. Propulsion system: includes engines and turbopumps.
+2. Structure: the load-bearing frame of the rocket.
+3. Guidance and navigation: gyroscopes, star trackers, and computers that keep it on course.
+4. Payload section: carries satellites, probes, or crew.
+5. Thermal systems: manage heating during ascent and reentry.
+
+THE ROCKET EQUATION
+Δv = Isp × g0 × ln(m0 / mf)
+where Δv is change in velocity, g0 is standard gravity, m0 initial mass, and mf final mass.
+This fundamental relationship defines performance limits of any rocket.
+
+STAGING
+Rockets use multiple stages to discard empty tanks and increase efficiency. Each stage burns its fuel and then separates, allowing the next stage to ignite.
+
+REUSABILITY
+Modern rockets, such as SpaceX’s Falcon 9, are partially reusable. Recovered boosters can be flown again after inspection and refurbishment, greatly reducing cost.
+
+MATERIALS AND MANUFACTURING
+Rockets are built from lightweight and heat-resistant materials such as aluminum alloys, titanium, and carbon fiber. Additive manufacturing (3D printing) is revolutionizing production of complex components.
+
+LAUNCH AND OPERATIONS
+A launch involves countdown, fueling, engine ignition, liftoff, stage separation, and payload deployment. Each phase is monitored by ground systems for telemetry and safety.
+
+FUTURE TECHNOLOGIES
+Next-generation propulsion includes nuclear thermal rockets, methane engines, and reusable upper stages. Interplanetary travel will rely on high-efficiency systems and on-orbit refueling.
+
+ROCKETS — DETAILED TEXT OVERVIEW
+
+Rockets are self-propelled vehicles that move by expelling high-speed exhaust gases. Their design combines physics, chemistry, materials science, and control engineering.
+
+HISTORY
+The first rockets were created in ancient China for fireworks and warfare. Centuries later, advances in chemistry and physics enabled liquid-fueled rockets like those built by Robert Goddard. During the 20th century, rockets became the core of space exploration efforts by the United States, USSR, and others.
+
+PHYSICS OF ROCKET PROPULSION
+Rockets obey Newton’s third law: every action has an equal and opposite reaction. Thrust (F) = mass flow rate × exhaust velocity. Efficiency is measured in specific impulse (Isp), which expresses how long one kilogram of propellant can produce one kilogram of thrust.
+
+TYPES OF ROCKET ENGINES
+- Solid rocket motors: contain pre-mixed fuel and oxidizer in a solid form.
+- Liquid rocket engines: store fuel and oxidizer separately, mixed in a combustion chamber.
+- Hybrid rockets: combine a solid fuel with a liquid oxidizer.
+- Electric propulsion: uses electricity to accelerate ions, very efficient for deep-space missions.
+
+COMPONENTS OF A ROCKET
+1. Propulsion system: includes engines and turbopumps.
+2. Structure: the load-bearing frame of the rocket.
+3. Guidance and navigation: gyroscopes, star trackers, and computers that keep it on course.
+4. Payload section: carries satellites, probes, or crew.
+5. Thermal systems: manage heating during ascent and reentry.
+
+THE ROCKET EQUATION
+Δv = Isp × g0 × ln(m0 / mf)
+where Δv is change in velocity, g0 is standard gravity, m0 initial mass, and mf final mass.
+This fundamental relationship defines performance limits of any rocket.
+
+STAGING
+Rockets use multiple stages to discard empty tanks and increase efficiency. Each stage burns its fuel and then separates, allowing the next stage to ignite.
+
+REUSABILITY
+Modern rockets, such as SpaceX’s Falcon 9, are partially reusable. Recovered boosters can be flown again after inspection and refurbishment, greatly reducing cost.
+
+MATERIALS AND MANUFACTURING
+Rockets are built from lightweight and heat-resistant materials such as aluminum alloys, titanium, and carbon fiber. Additive manufacturing (3D printing) is revolutionizing production of complex components.
+
+LAUNCH AND OPERATIONS
+A launch involves countdown, fueling, engine ignition, liftoff, stage separation, and payload deployment. Each phase is monitored by ground systems for telemetry and safety.
+
+FUTURE TECHNOLOGIES
+Next-generation propulsion includes nuclear thermal rockets, methane engines, and reusable upper stages. Interplanetary travel will rely on high-efficiency systems and on-orbit refueling.
+
+ROCKETS — DETAILED TEXT OVERVIEW
+
+Rockets are self-propelled vehicles that move by expelling high-speed exhaust gases. Their design combines physics, chemistry, materials science, and control engineering.
+
+HISTORY
+The first rockets were created in ancient China for fireworks and warfare. Centuries later, advances in chemistry and physics enabled liquid-fueled rockets like those built by Robert Goddard. During the 20th century, rockets became the core of space exploration efforts by the United States, USSR, and others.
+
+PHYSICS OF ROCKET PROPULSION
+Rockets obey Newton’s third law: every action has an equal and opposite reaction. Thrust (F) = mass flow rate × exhaust velocity. Efficiency is measured in specific impulse (Isp), which expresses how long one kilogram of propellant can produce one kilogram of thrust.
+
+TYPES OF ROCKET ENGINES
+- Solid rocket motors: contain pre-mixed fuel and oxidizer in a solid form.
+- Liquid rocket engines: store fuel and oxidizer separately, mixed in a combustion chamber.
+- Hybrid rockets: combine a solid fuel with a liquid oxidizer.
+- Electric propulsion: uses electricity to accelerate ions, very efficient for deep-space missions.
+
+COMPONENTS OF A ROCKET
+1. Propulsion system: includes engines and turbopumps.
+2. Structure: the load-bearing frame of the rocket.
+3. Guidance and navigation: gyroscopes, star trackers, and computers that keep it on course.
+4. Payload section: carries satellites, probes, or crew.
+5. Thermal systems: manage heating during ascent and reentry.
+
+THE ROCKET EQUATION
+Δv = Isp × g0 × ln(m0 / mf)
+where Δv is change in velocity, g0 is standard gravity, m0 initial mass, and mf final mass.
+This fundamental relationship defines performance limits of any rocket.
+
+STAGING
+Rockets use multiple stages to discard empty tanks and increase efficiency. Each stage burns its fuel and then separates, allowing the next stage to ignite.
+
+REUSABILITY
+Modern rockets, such as SpaceX’s Falcon 9, are partially reusable. Recovered boosters can be flown again after inspection and refurbishment, greatly reducing cost.
+
+MATERIALS AND MANUFACTURING
+Rockets are built from lightweight and heat-resistant materials such as aluminum alloys, titanium, and carbon fiber. Additive manufacturing (3D printing) is revolutionizing production of complex components.
+
+LAUNCH AND OPERATIONS
+A launch involves countdown, fueling, engine ignition, liftoff, stage separation, and payload deployment. Each phase is monitored by ground systems for telemetry and safety.
+
+FUTURE TECHNOLOGIES
+Next-generation propulsion includes nuclear thermal rockets, methane engines, and reusable upper stages. Interplanetary travel will rely on high-efficiency systems and on-orbit refueling.
+
+ROCKETS — DETAILED TEXT OVERVIEW
+
+Rockets are self-propelled vehicles that move by expelling high-speed exhaust gases. Their design combines physics, chemistry, materials science, and control engineering.
+
+HISTORY
+The first rockets were created in ancient China for fireworks and warfare. Centuries later, advances in chemistry and physics enabled liquid-fueled rockets like those built by Robert Goddard. During the 20th century, rockets became the core of space exploration efforts by the United States, USSR, and others.
+
+PHYSICS OF ROCKET PROPULSION
+Rockets obey Newton’s third law: every action has an equal and opposite reaction. Thrust (F) = mass flow rate × exhaust velocity. Efficiency is measured in specific impulse (Isp), which expresses how long one kilogram of propellant can produce one kilogram of thrust.
+
+TYPES OF ROCKET ENGINES
+- Solid rocket motors: contain pre-mixed fuel and oxidizer in a solid form.
+- Liquid rocket engines: store fuel and oxidizer separately, mixed in a combustion chamber.
+- Hybrid rockets: combine a solid fuel with a liquid oxidizer.
+- Electric propulsion: uses electricity to accelerate ions, very efficient for deep-space missions.
+
+COMPONENTS OF A ROCKET
+1. Propulsion system: includes engines and turbopumps.
+2. Structure: the load-bearing frame of the rocket.
+3. Guidance and navigation: gyroscopes, star trackers, and computers that keep it on course.
+4. Payload section: carries satellites, probes, or crew.
+5. Thermal systems: manage heating during ascent and reentry.
+
+THE ROCKET EQUATION
+Δv = Isp × g0 × ln(m0 / mf)
+where Δv is change in velocity, g0 is standard gravity, m0 initial mass, and mf final mass.
+This fundamental relationship defines performance limits of any rocket.
+
+STAGING
+Rockets use multiple stages to discard empty tanks and increase efficiency. Each stage burns its fuel and then separates, allowing the next stage to ignite.
+
+REUSABILITY
+Modern rockets, such as SpaceX’s Falcon 9, are partially reusable. Recovered boosters can be flown again after inspection and refurbishment, greatly reducing cost.
+
+MATERIALS AND MANUFACTURING
+Rockets are built from lightweight and heat-resistant materials such as aluminum alloys, titanium, and carbon fiber. Additive manufacturing (3D printing) is revolutionizing production of complex components.
+
+LAUNCH AND OPERATIONS
+A launch involves countdown, fueling, engine ignition, liftoff, stage separation, and payload deployment. Each phase is monitored by ground systems for telemetry and safety.
+
+FUTURE TECHNOLOGIES
+Next-generation propulsion includes nuclear thermal rockets, methane engines, and reusable upper stages. Interplanetary travel will rely on high-efficiency systems and on-orbit refueling.
+
+ROCKETS — DETAILED TEXT OVERVIEW
+
+Rockets are self-propelled vehicles that move by expelling high-speed exhaust gases. Their design combines physics, chemistry, materials science, and control engineering.
+
+HISTORY
+The first rockets were created in ancient China for fireworks and warfare. Centuries later, advances in chemistry and physics enabled liquid-fueled rockets like those built by Robert Goddard. During the 20th century, rockets became the core of space exploration efforts by the United States, USSR, and others.
+
+PHYSICS OF ROCKET PROPULSION
+Rockets obey Newton’s third law: every action has an equal and opposite reaction. Thrust (F) = mass flow rate × exhaust velocity. Efficiency is measured in specific impulse (Isp), which expresses how long one kilogram of propellant can produce one kilogram of thrust.
+
+TYPES OF ROCKET ENGINES
+- Solid rocket motors: contain pre-mixed fuel and oxidizer in a solid form.
+- Liquid rocket engines: store fuel and oxidizer separately, mixed in a combustion chamber.
+- Hybrid rockets: combine a solid fuel with a liquid oxidizer.
+- Electric propulsion: uses electricity to accelerate ions, very efficient for deep-space missions.
+
+COMPONENTS OF A ROCKET
+1. Propulsion system: includes engines and turbopumps.
+2. Structure: the load-bearing frame of the rocket.
+3. Guidance and navigation: gyroscopes, star trackers, and computers that keep it on course.
+4. Payload section: carries satellites, probes, or crew.
+5. Thermal systems: manage heating during ascent and reentry.
+
+THE ROCKET EQUATION
+Δv = Isp × g0 × ln(m0 / mf)
+where Δv is change in velocity, g0 is standard gravity, m0 initial mass, and mf final mass.
+This fundamental relationship defines performance limits of any rocket.
+
+STAGING
+Rockets use multiple stages to discard empty tanks and increase efficiency. Each stage burns its fuel and then separates, allowing the next stage to ignite.
+
+REUSABILITY
+Modern rockets, such as SpaceX’s Falcon 9, are partially reusable. Recovered boosters can be flown again after inspect

@@ -1,0 +1,47 @@
+ROCKETS — A SHORT OVERVIEW
+
+Rockets are vehicles that move by expelling mass in one direction to produce thrust in the opposite direction.
+They operate on Newton’s third law of motion. The modern rocket evolved from early gunpowder devices to complex
+machines capable of placing satellites and humans in orbit.
+
+TYPES OF ROCKETS
+- Solid rockets: simple, reliable, but non-restartable.
+- Liquid rockets: controllable and efficient, used for most space launches.
+- Hybrid rockets: mix of solid and liquid components.
+
+KEY PARTS
+1. Propellant: fuel + oxidizer.
+2. Engine: produces thrust.
+3. Guidance and control: keeps the rocket stable.
+4. Structure: holds all systems together.
+5. Payload: the useful cargo.
+
+THE ROCKET EQUATION
+Δv = Isp * g0 * ln(m0/mf)
+This formula defines the change in velocity achievable based on mass and propellant efficiency.
+
+APPLICATIONS
+Rockets launch satellites, carry astronauts, and explore planets. Reusable rockets are reducing cost and increasing access to space.
+
+FUTURE TRENDS
+Electric propulsion, reusable boosters, and nuclear-powered engines may enable human missions to Mars and beyond.
+
+# Additional notes on rocketry principles and engineering details.
+
+# Additional notes on rocketry principles and engineering details.
+
+# Additional notes on rocketry principles and engineering details.
+
+# Additional notes on rocketry principles and engineering details.
+
+# Additional notes on rocketry principles and engineering details.
+
+# Additional notes on rocketry principles and engineering details.
+
+# Additional notes on rocketry principles and engineering details.
+
+# Additional notes on rocketry principles and engineering details.
+
+# Additional notes on rocketry principles and engineering details.
+
+# Additional notes on rocketry principles and engineering details.
